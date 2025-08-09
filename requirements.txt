@@ -1,0 +1,20 @@
+# Core LlamaIndex packages
+llama-index>=0.9.0
+llama-index-llms-anthropic>=0.1.0
+llama-index-agent-openai>=0.1.0
+
+# Anthropic Claude API
+anthropic>=0.25.0
+
+# Core dependencies
+pydantic>=2.0.0
+typing-extensions>=4.5.0
+python-dotenv>=1.0.0
+
+# Streamlit UI
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# Optional but recommended
+jupyter>=1.0.0
+notebook>=6.5.0
